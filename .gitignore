@@ -1,0 +1,11 @@
+.env
+vendor/
+writable/cache/
+writable/logs/
+writable/session/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.zip
+assets/

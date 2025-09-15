@@ -1,0 +1,1 @@
+$("#stim").click(function(){$("#cl2").addClass("active"),$("#cl1").removeClass("active"),$("#cl3").removeClass("active"),$("#cltb1").hide(1e3),$("#cltb2").hide(1e3),$("#cltb3").hide(1e3),$("#sim").show(1e3)});
